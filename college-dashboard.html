@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>College Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body class="dashboard-page college-dashboard">
+    <main class="dashboard-wrapper">
+      <section class="dashboard-card">
+        <h1>College Dashboard</h1>
+        <div class="dashboard-grid">
+          <div class="dashboard-item">
+            College Name
+            <span id="collegeDisplayName">-</span>
+          </div>
+          <div class="dashboard-item">
+            Email
+            <span id="collegeEmail">-</span>
+          </div>
+          <div class="dashboard-item" style="grid-column: 1 / -1;">
+            Address
+            <span id="collegeAddress">-</span>
+          </div>
+        </div>
+        <button id="logoutButton" class="secondary-btn" type="button">Logout</button>
+      </section>
+    </main>
+  </body>
+</html>

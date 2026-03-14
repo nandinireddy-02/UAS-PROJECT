@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - University Affiliation System</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body class="auth-page">
+    <main class="auth-wrapper">
+      <section class="auth-card" aria-labelledby="loginTitle">
+        <h1 id="loginTitle">Login - University Affiliation System</h1>
+        <p class="auth-subtitle">Choose your role and sign in to continue.</p>
+
+        <form id="loginForm" novalidate>
+          <label for="loginEmail">Email</label>
+          <input id="loginEmail" name="email" type="email" placeholder="Enter your email" required />
+
+          <label for="loginPassword">Password</label>
+          <input id="loginPassword" name="password" type="password" placeholder="Enter your password" required />
+
+          <label for="loginRole">Role</label>
+          <select id="loginRole" name="role" required>
+            <option value="">Select role</option>
+            <option value="College">College</option>
+            <option value="Admin">Admin</option>
+          </select>
+
+          <button type="submit" class="primary-btn">Login</button>
+        </form>
+
+        <p id="loginMessage" class="message" role="status" aria-live="polite"></p>
+        <p class="hint">Admin credentials: admin@university.edu / admin123</p>
+        <p class="form-link"><a href="index.html">Back to Home</a></p>
+        <p class="form-link">New college? <a href="register.html">Register here.</a></p>
+      </section>
+    </main>
+  </body>
+</html>

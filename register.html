@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>College Registration</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body class="auth-page">
+    <main class="auth-wrapper">
+      <section class="auth-card" aria-labelledby="registerTitle">
+        <h1 id="registerTitle">College Registration</h1>
+        <p class="auth-subtitle">Create your college account to access the affiliation portal.</p>
+
+        <form id="registerForm" novalidate>
+          <label for="collegeName">College Name</label>
+          <input id="collegeName" name="collegeName" type="text" placeholder="Enter college name" required />
+
+          <label for="regEmail">Email</label>
+          <input id="regEmail" name="email" type="email" placeholder="name@college.edu" required />
+
+          <label for="regPassword">Password</label>
+          <input id="regPassword" name="password" type="password" placeholder="Minimum 6 characters" required />
+
+          <label for="address">Address</label>
+          <textarea id="address" name="address" rows="4" placeholder="Enter complete college address" required></textarea>
+
+          <button type="submit" class="primary-btn">Register</button>
+        </form>
+
+        <p id="registerMessage" class="message" role="status" aria-live="polite"></p>
+        <p class="form-link"><a href="index.html">Back to Home</a></p>
+        <p class="form-link">Already registered? <a href="login.html">Login here.</a></p>
+      </section>
+    </main>
+  </body>
+</html>
